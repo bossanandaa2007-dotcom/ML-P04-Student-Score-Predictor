@@ -1,0 +1,15 @@
+﻿# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model artifacts
+models/*.joblib
+
+# Output artifacts
+outputs/*.csv
+outputs/*.txt
